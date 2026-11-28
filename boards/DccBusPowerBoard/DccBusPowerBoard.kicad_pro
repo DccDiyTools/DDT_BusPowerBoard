@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "BusPowerBoard.kicad_pro",
+    "filename": "DccBusPowerBoard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,8 +656,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "BusPowerBoard.kicad_sch",
-        "name": "Raíz",
+        "filename": "DccBusPowerBoard.kicad_sch",
+        "name": "DccBusPowerBoard",
         "uuid": "39f38249-4cee-44e9-b0e4-64337c80c812"
       }
     ],

@@ -70,7 +70,64 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|114675000|58585000|4314818a-0473-4d4f-9355-69031528342a|b3e85ded-abb5-4bf8-88e5-191c0e24fa8e",
+          ""
+        ],
+        [
+          "courtyards_overlap|116058218|80515000|513dd6f8-968b-4ab1-8c6e-8bad62dddd95|56aa3570-8026-424c-8c9d-d382f909f5c8",
+          ""
+        ],
+        [
+          "npth_inside_courtyard|120000000|63680000|35c0179a-ed00-46dd-8e80-d3f8cff333cb|4314818a-0473-4d4f-9355-69031528342a",
+          ""
+        ],
+        [
+          "npth_inside_courtyard|120000000|86320000|a79ffd3b-e1d0-4059-9b8e-aeafff5002c5|513dd6f8-968b-4ab1-8c6e-8bad62dddd95",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|118500000|68000000|b0c1f860-1aff-4a62-9e56-80de15b21190|4314818a-0473-4d4f-9355-69031528342a",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|118500000|82000000|1aa17cd4-34a1-4266-9e5e-f90a891d9f87|513dd6f8-968b-4ab1-8c6e-8bad62dddd95",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|121500000|68000000|87994723-d4ad-4650-81cc-6c8ea7a03e07|4314818a-0473-4d4f-9355-69031528342a",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|121500000|82000000|1712f707-ddcf-4829-a91a-4f2675827c04|513dd6f8-968b-4ab1-8c6e-8bad62dddd95",
+          ""
+        ],
+        [
+          "silk_edge_clearance|112140000|58000000|6f396229-7dde-42d4-9784-c6ab9926d506|c1b238f1-401f-4d5f-92e1-099fd4b9cead",
+          ""
+        ],
+        [
+          "silk_edge_clearance|112140000|92000017|229c0293-ecca-4b8c-a6de-406589cfc2e2|9b3000a4-92c6-41e8-90d1-128b11bb9e15",
+          ""
+        ],
+        [
+          "silk_edge_clearance|127860000|58000000|6f396229-7dde-42d4-9784-c6ab9926d506|ea813651-6ca1-4208-877b-60adfe663b9a",
+          ""
+        ],
+        [
+          "silk_edge_clearance|127860000|92000022|229c0293-ecca-4b8c-a6de-406589cfc2e2|25ac7e11-2bb0-4db1-bb78-40c0e9a6159a",
+          ""
+        ],
+        [
+          "silk_edge_clearance|58500000|68290000|38ec8576-9e29-4e3c-a38f-a25c4d9ffcb4|2ffbcad6-a3a0-4f1f-92d9-d104d2ca6cdc",
+          ""
+        ],
+        [
+          "silk_edge_clearance|58500000|82310000|38ec8576-9e29-4e3c-a38f-a25c4d9ffcb4|464b3307-3b94-4604-962d-a5808f41aeb4",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },

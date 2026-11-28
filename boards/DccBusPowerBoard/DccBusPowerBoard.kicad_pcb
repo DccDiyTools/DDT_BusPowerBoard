@@ -443,15 +443,15 @@
 			(uuid "a8af15c7-c4ac-42df-9548-9027b10dbd7e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/436500200.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.5 9 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -759,15 +759,15 @@
 			(uuid "5a4f3448-336d-4498-b90f-ba9719954be5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/XT60PW-M.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.25 -1.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -180 -0)
 			)
 		)
 	)
@@ -1088,15 +1088,15 @@
 			(uuid "237b9631-0d5c-4db5-910b-7d684a7795e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/436500200.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.5 9 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -1417,15 +1417,15 @@
 			(uuid "b27681f5-ff50-4c21-9536-1898252cd691")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/436500200.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.5 9 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -1733,15 +1733,15 @@
 			(uuid "0fc5aa47-22c6-45d9-9073-5e655cc4b58c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/XT60PW-M.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.25 -1.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -180 -0)
 			)
 		)
 	)
@@ -2166,15 +2166,15 @@
 			(uuid "ce89946e-cc5e-445a-8012-abc02b6b5a8e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/XT60PW-M.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.25 -1.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -180 -0)
 			)
 		)
 	)
@@ -2495,17 +2495,6 @@
 			(uuid "1aa17cd4-34a1-4266-9e5e-f90a891d9f87")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Connector_Molex:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal"
 		(layer "F.Cu")
@@ -2824,15 +2813,15 @@
 			(uuid "7512d177-4bcd-4787-b5b6-debbd07fae0a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/436500200.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.5 9 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -3153,15 +3142,15 @@
 			(uuid "1356635a-4565-433f-ae6c-0cdec49fbd9f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/436500200.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.5 9 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -3599,15 +3588,15 @@
 			(uuid "3315cc00-9104-42e2-8080-a1e1c202215c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/436500200.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 1.5 9 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -3928,17 +3917,6 @@
 			(uuid "87994723-d4ad-4650-81cc-6c8ea7a03e07")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 	)
 	(footprint "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
 		(layer "F.Cu")
@@ -4314,15 +4292,15 @@
 			(uuid "4abe0167-bc17-4d00-962e-7c748efd23f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dfiles/XT60PW-F.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 4 -1.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -180 -0)
 			)
 		)
 	)
